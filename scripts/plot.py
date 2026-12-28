@@ -91,13 +91,13 @@ def main():
                 x.plot([k] * len(runs[k]), [float(r[key]) for r in runs[k]], "o", ms=4, color=EST, alpha=.35, mew=0)
             x.plot(v, m, "-o", color=EST, ms=6.5, mec="white", mew=1.3)
             i = v.index(1.0)
-            x.annotate(f"default\n{m[i]:.0f}" if key == "ms_mean" else f"default\n{m[i]:.2f}", (1.0, m[i]),
-                       xytext=(14, 30) if key == "ms_mean" else (0, 12), textcoords="offset points", ha="center", fontsize=8.5)
+            x.annotate(f"default: {m[i]:.0f}" if key == "ms_mean" else f"default\n{m[i]:.2f}", (1.0, m[i]),
+                       xytext=(20, 8) if key == "ms_mean" else (0, 12), textcoords="offset points", ha="center", fontsize=8.5)
             x.set(title=name, xlabel="voxel size (m)", ylim=(0, max(m) * 1.18), xticks=v)
             x.set_xticklabels([f"{k:g}" for k in v], fontsize=7.5)
             if key == "ms_mean":
                 x.axhline(100, color=SOFT, lw=1.3, ls=(0, (5, 3)))
-                x.text(2.05, 106, "lidar rate, 100 ms", ha="right", va="bottom", fontsize=7.5)
+                x.text(2.05, 112, "lidar rate, 100 ms", ha="right", va="bottom", fontsize=7.5)
         fig.tight_layout(w_pad=1.2); fig.savefig(a.out / "voxel_sweep.png"); plt.close(fig)
     print("figures in", a.out)
 
