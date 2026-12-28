@@ -1,0 +1,115 @@
+Starting >>> kiss_icp
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The C compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+CMake Deprecation Warning at ~/ros2_ws/build/kiss_icp/_deps/tessil-src/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+-- Found FastRTPS: /opt/ros/humble/include
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found rclcpp_components: 16.0.21 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2_ros: 0.25.24 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+-- Configuring done (15.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: ~/ros2_ws/build/kiss_icp
+[ 14%] Building CXX object CMakeFiles/kiss_icp_node.dir/rclcpp_components/node_main_kiss_icp_node.cpp.o
+[ 21%] Building CXX object kiss_icp/metrics/CMakeFiles/kiss_icp_metrics.dir/Metrics.cpp.o
+[ 21%] Building CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Registration.cpp.o
+[ 28%] Building CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelHashMap.cpp.o
+[ 35%] Building CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelUtils.cpp.o
+[ 42%] Building CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Preprocessing.cpp.o
+[ 50%] Linking CXX executable kiss_icp_node
+[ 50%] Built target kiss_icp_node
+[ 57%] Building CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Threshold.cpp.o
+[ 64%] Linking CXX static library libkiss_icp_core.a
+[Processing: kiss_icp]
+[ 64%] Built target kiss_icp_core
+[ 71%] Building CXX object kiss_icp/pipeline/CMakeFiles/kiss_icp_pipeline.dir/KissICP.cpp.o
+[ 78%] Linking CXX static library libkiss_icp_pipeline.a
+[ 78%] Built target kiss_icp_pipeline
+[ 85%] Building CXX object CMakeFiles/odometry_component.dir/src/OdometryServer.cpp.o
+[ 92%] Linking CXX static library libkiss_icp_metrics.a
+[ 92%] Built target kiss_icp_metrics
+[100%] Linking CXX shared library libodometry_component.so
+[Processing: kiss_icp]
+[Processing: kiss_icp]
+[100%] Built target odometry_component
+-- Install configuration: "Release"
+-- Installing: ~/ros2_ws/install/kiss_icp/lib/kiss_icp/kiss_icp_node
+-- Set non-toolchain portion of runtime path of "~/ros2_ws/install/kiss_icp/lib/kiss_icp/kiss_icp_node" to ""
+-- Installing: ~/ros2_ws/install/kiss_icp/lib/libodometry_component.so
+-- Set non-toolchain portion of runtime path of "~/ros2_ws/install/kiss_icp/lib/libodometry_component.so" to ""
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//launch
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//launch/odometry.launch.py
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//rviz
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//rviz/kiss_icp.rviz
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//config
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp//config/config.yaml
+-- Installing: ~/ros2_ws/install/kiss_icp/share/ament_index/resource_index/package_run_dependencies/kiss_icp
+-- Installing: ~/ros2_ws/install/kiss_icp/share/ament_index/resource_index/parent_prefix_path/kiss_icp
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/environment/ament_prefix_path.sh
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/environment/ament_prefix_path.dsv
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/environment/path.sh
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/environment/path.dsv
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/local_setup.bash
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/local_setup.sh
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/local_setup.zsh
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/local_setup.dsv
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/package.dsv
+-- Installing: ~/ros2_ws/install/kiss_icp/share/ament_index/resource_index/packages/kiss_icp
+-- Installing: ~/ros2_ws/install/kiss_icp/share/ament_index/resource_index/rclcpp_components/kiss_icp
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/cmake/kiss_icpConfig.cmake
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/cmake/kiss_icpConfig-version.cmake
+-- Installing: ~/ros2_ws/install/kiss_icp/share/kiss_icp/package.xml
+--- stderr: kiss_icp
+CMake Deprecation Warning at ~/ros2_ws/build/kiss_icp/_deps/tessil-src/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+---
+Finished <<< kiss_icp [1min 44s]
+
+Summary: 1 package finished [1min 44s]
+  1 package had stderr output: kiss_icp
+
+real	1m44.674s
+user	2m24.500s
+sys	0m24.908s

@@ -1,0 +1,21 @@
+[INFO] [1798480802.218106160] [kiss_icp_node]: Initializing parameters
+[INFO] [1798480802.218343493] [kiss_icp_node]: 	Base frame: 
+[INFO] [1798480802.218361537] [kiss_icp_node]: 	LiDAR odometry frame: odom_lidar
+[INFO] [1798480802.218374518] [kiss_icp_node]: 	Publish odometry transform: 1
+[INFO] [1798480802.218395158] [kiss_icp_node]: 	Invert odometry transform: 0
+[INFO] [1798480802.218405704] [kiss_icp_node]: 	Publish debug clouds: 0
+[INFO] [1798480802.218416390] [kiss_icp_node]: 	Position covariance: 0.10
+[INFO] [1798480802.218430233] [kiss_icp_node]: 	Orientation covariance: 0.10
+[INFO] [1798480802.218441130] [kiss_icp_node]: 	Max range: 100.00
+[INFO] [1798480802.218461469] [kiss_icp_node]: 	Min range: 0.00
+[INFO] [1798480802.218472445] [kiss_icp_node]: 	Deskew: 0
+[INFO] [1798480802.218482289] [kiss_icp_node]: 	Voxel size: 1.50
+[INFO] [1798480802.218493596] [kiss_icp_node]: 	Max points per voxel: 20
+[INFO] [1798480802.218507460] [kiss_icp_node]: 	Initial threshold: 2.00
+[INFO] [1798480802.218518607] [kiss_icp_node]: 	Min motion threshold: 0.10
+[INFO] [1798480802.218529523] [kiss_icp_node]: 	Max number of iterations: 500
+[INFO] [1798480802.218539808] [kiss_icp_node]: 	Convergence criterion: 0.00
+[INFO] [1798480802.218550735] [kiss_icp_node]: 	Max number of threads: 0
+[INFO] [1798480802.225230386] [kiss_icp_node]: KISS-ICP ROS 2 odometry node initialized
+[WARN] [1798480802.892777868] [kiss_icp_node]: Field 't', 'timestamp', 'time_stamp', or 'time'  does not exist. Disabling scan deskewing
+[INFO] [1798480815.663819891] [rclcpp]: signal_handler(SIGINT/SIGTERM)

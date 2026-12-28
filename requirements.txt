@@ -1,0 +1,5 @@
+evo==1.38.0
+numpy
+scipy
+matplotlib
+cmake>=3.28,<4

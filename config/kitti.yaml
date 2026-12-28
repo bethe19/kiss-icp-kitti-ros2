@@ -1,0 +1,22 @@
+# KISS-ICP on the KITTI odometry benchmark.
+# Everything is the v1.3.0 default except data.deskew: the benchmark scans are
+# already motion compensated, so compensating them again would add an error.
+kiss_icp_node:
+  ros__parameters:
+    lidar_odom_frame: "odom_lidar"
+    publish_odom_tf: true
+    invert_odom_tf: false
+    data:
+      deskew: false            # default: true
+      max_range: 100.0
+      min_range: 0.0
+    mapping:
+      voxel_size: 1.0          # default: max_range / 100; varied in Part 6
+      max_points_per_voxel: 20
+    adaptive_threshold:
+      initial_threshold: 2.0
+      min_motion_th: 0.1
+    registration:
+      max_num_iterations: 500
+      convergence_criterion: 0.0001
+      max_num_threads: 0

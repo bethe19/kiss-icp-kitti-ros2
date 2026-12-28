@@ -1,0 +1,28 @@
+Starting >>> kiss_icp
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at ~/ros2_ws/build/kiss_icp/_deps/sophus-src/CMakeLists.txt:1 (cmake_minimum_required):
+  CMake 3.24 or higher is required.  You are running version 3.22.1
+
+
+-- Configuring incomplete, errors occurred!
+See also "~/ros2_ws/build/kiss_icp/CMakeFiles/CMakeOutput.log".
+--- stderr: kiss_icp
+CMake Error at ~/ros2_ws/build/kiss_icp/_deps/sophus-src/CMakeLists.txt:1 (cmake_minimum_required):
+  CMake 3.24 or higher is required.  You are running version 3.22.1
+
+
+---
+Failed   <<< kiss_icp [13.8s, exited with code 1]
+
+Summary: 0 packages finished [15.4s]
+  1 package failed: kiss_icp
+  1 package had stderr output: kiss_icp
+
+real	0m17.385s
+user	0m2.206s
+sys	0m2.922s

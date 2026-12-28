@@ -1,0 +1,7 @@
+data/
+report/
+__pycache__/
+*.part
+results/*/recorded*
+results/20*
+results/latest

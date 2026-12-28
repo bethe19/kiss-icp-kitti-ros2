@@ -1,0 +1,10 @@
+ ───────────────────────────────────────────────── 
+                           Metric   Value   Units  
+ ───────────────────────────────────────────────── 
+        Average Translation Error   0.357   %      
+         Average Rotational Error   0.001   deg/m  
+  Absolute Trajectory Error (ATE)   1.067   m      
+  Absolute Rotational Error (ARE)   0.653   rad    
+                Average Frequency    14     Hz     
+                  Average Runtime    72     ms     
+ ───────────────────────────────────────────────── 

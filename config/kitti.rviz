@@ -1,0 +1,85 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Splitter Ratio: 0.5
+    Tree Height: 200
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Local map
+      Enabled: true
+      Topic: {Value: /kiss/local_map, Depth: 1, Reliability Policy: Reliable, Durability Policy: Volatile, History Policy: Keep Last}
+      Style: Points
+      Size (Pixels): 2
+      Alpha: 0.6
+      Color Transformer: AxisColor
+      Position Transformer: XYZ
+      Axis: Z
+      Autocompute Value Bounds: {Value: false}
+      Max Value: 6
+      Min Value: -3
+      Use Fixed Frame: true
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Current scan
+      Enabled: true
+      Topic: {Value: /kiss/keypoints, Depth: 1, Reliability Policy: Reliable, Durability Policy: Volatile, History Policy: Keep Last}
+      Style: Points
+      Size (Pixels): 4
+      Alpha: 1
+      Color Transformer: FlatColor
+      Position Transformer: XYZ
+      Color: 255; 235; 90
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: Ground truth
+      Enabled: true
+      Topic: {Value: /ground_truth, Depth: 1, Reliability Policy: Reliable, Durability Policy: Transient Local, History Policy: Keep Last}
+      Line Style: Billboards
+      Line Width: 0.8
+      Color: 244; 114; 48
+      Alpha: 1
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: KISS-ICP estimate
+      Enabled: true
+      Topic: {Value: /estimate, Depth: 1, Reliability Policy: Reliable, Durability Policy: Transient Local, History Policy: Keep Last}
+      Line Style: Billboards
+      Line Width: 0.4
+      Color: 80; 190; 255
+      Alpha: 1
+      Value: true
+    - Class: rviz_default_plugins/Axes
+      Name: Lidar
+      Enabled: true
+      Reference Frame: velodyne
+      Length: 4
+      Radius: 0.4
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 20; 24; 32
+    Fixed Frame: odom_lidar
+    Frame Rate: 20
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/ThirdPersonFollower
+      Name: Current View
+      Target Frame: velodyne
+      Distance: 120
+      Pitch: 0.75
+      Yaw: 3.14159
+      Focal Point: {X: -8, Y: 0, Z: 0}
+      Near Clip Distance: 0.01
+      Value: ThirdPersonFollower (rviz_default_plugins)
+    Saved: ~
+Window Geometry:
+  Displays: {collapsed: false}
+  Height: 1080
+  Width: 1200
+  X: 720
+  Y: 0

@@ -1,0 +1,6 @@
+Results for KITTIOdometryDataset:04
+AVG translational error:0.355
+AVG rotational    error:0.147
+ATE translation     [m]:1.078
+ATE rotation      [rad]:0.602
+AVG FPS           [fps]:13
